@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:8000";
+const BASE_URL = "https://sentra-anur.onrender.com";
 
 export const sendMessage = async (payload) => {
   const res = await fetch(`${BASE_URL}/chat`, {
