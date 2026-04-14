@@ -1,0 +1,18 @@
+/* Reset default spacing */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Root container */
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
